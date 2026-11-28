@@ -8,6 +8,9 @@ apk-build/
 dist/*unsigned*
 dist/*.apk
 dist/final-screen.png
+dist/verify/
+demo/server.log
+demo/server.err
 
 # test sandbox
 test/node_modules/
