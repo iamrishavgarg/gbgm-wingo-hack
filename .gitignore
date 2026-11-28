@@ -1,0 +1,21 @@
+# secrets — NEVER commit
+release/signing.env
+*.keystore
+*.jks
+
+# build intermediates
+apk-build/
+dist/*unsigned*
+dist/*.apk
+dist/final-screen.png
+
+# test sandbox
+test/node_modules/
+test/apkcheck/
+node_modules/
+
+# os noise
+Thumbs.db
+.DS_Store
+dist/*.idsig
+dist/*.test.js
