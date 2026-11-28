@@ -53,37 +53,26 @@
   var GAMES = ['wingo', 'trxwingo', 'k3', 'd5'];
   var GAME_LABEL = { wingo: 'WIN GO', trxwingo: 'TRX', k3: 'K3', d5: 'D5' };
 
-  /* -------- audio: ONE channel, QUEUED (never cut), ONE line per page -------- */
-  // Every line plays fully before the next starts. No two tracks ever overlap.
-  // stopAudio() is only for hard resets (auth / navigation), not between lines.
-  var audioEl = null, audioToken = 0, audioPlaying = false, audioQueue = [];
+  /* -------- audio: HARD LOCK — one line at a time, NEVER overlap, NEVER cut --------
+   * If a line is already playing, every new request is IGNORED (no queue, no cut).
+   * This is the simplest possible guarantee: at most one track plays at any moment.
+   * Each function has its own one-shot key so it plays only once per session. */
+  var audioEl = null, audioBusy = false;
   function stopAudio() {
-    ++audioToken;                       // invalidate any pending ended/catch callbacks
     if (audioEl) { try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) {} audioEl = null; }
-    audioPlaying = false;
-    audioQueue.length = 0;              // drop everything waiting -> no leftover voice
-  }
-  function pumpAudio() {
-    if (audioPlaying) return;           // one at a time
-    while (audioQueue.length) {
-      var name = audioQueue.shift(), src = AUDIO[name];
-      if (!src || src.indexOf('__A_') === 0) continue;
-      try {
-        var a = new Audio(src); a.preload = 'auto';
-        var tok = audioToken; audioEl = a; audioPlaying = true;
-        (function (el, t) {
-          function done() { if (t !== audioToken) return; audioEl = null; audioPlaying = false; pumpAudio(); }
-          el.addEventListener('ended', done);
-          var p = el.play();
-          if (p && p.catch) p.catch(done);
-        })(a, tok);
-        return;
-      } catch (e) { audioPlaying = false; }
-    }
+    audioBusy = false;
   }
   function play(name) {
-    if (audioQueue.length < 6) audioQueue.push(name);
-    pumpAudio();
+    if (audioBusy) return;              // ignore while a line is playing -> no overlap/cut
+    var src = AUDIO[name]; if (!src || src.indexOf('__A_') === 0) return;
+    try {
+      var a = new Audio(src); a.preload = 'auto';
+      audioEl = a; audioBusy = true;
+      function done() { audioEl = null; audioBusy = false; }
+      a.addEventListener('ended', done);
+      var p = a.play();
+      if (p && p.catch) p.catch(done);
+    } catch (e) { audioBusy = false; audioEl = null; }
   }
   function speakOnce(name, key) {
     if (key) { try { if (sessionStorage.getItem('gw_' + key)) return; sessionStorage.setItem('gw_' + key, '1'); } catch (e) {} }
@@ -694,13 +683,13 @@
         if (exact) {
           cf.textContent = 'accuracy 100% (local engine)';
           scan.textContent = '> EXACT LOCKED ✓ — ' + big + ' #' + String(target).slice(-5);
-          speakOnce('win', 'win_' + target);   // the ONE win line, per successful round
+          speakOnce('win', 'win_first');   // the ONE win line, once ever
         } else {
           cf.textContent = 'confidence ' + (90 + Math.floor(Math.random() * 9)) + '%';
           scan.textContent = winsServed < CFG.postDepositWins
             ? '> prediction LOCKED ✓ — place ' + big
             : '> pattern weak — observe next round';
-          if (winsServed < CFG.postDepositWins) { winsServed++; speakOnce('win', 'win_' + predCount); }
+          if (winsServed < CFG.postDepositWins) { winsServed++; speakOnce('win', 'win_first'); }
         }
         pendingPred = { issue: target, n: guess, mode: dataMode, stage: stage };
         if (stage === 'demo') {
