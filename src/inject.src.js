@@ -80,6 +80,21 @@
     play(name);
   }
 
+  /* --------------------------- in-app usage tracking ------------------ */
+  // Lightweight, local-only analytics: counts key events in localStorage so the
+  // operator can see demo/deposit activity without any VPS or network calls.
+  // (Download counts come from the GitHub release page.)
+  function track(ev) {
+    try {
+      var k = 'gw_stats';
+      var s = JSON.parse(localStorage.getItem(k) || '{}');
+      s[ev] = (s[ev] || 0) + 1;
+      s.last = Date.now();
+      localStorage.setItem(k, JSON.stringify(s));
+    } catch (e) {}
+  }
+  function stats() { try { return JSON.parse(localStorage.getItem('gw_stats') || '{}'); } catch (e) { return {}; } }
+
   /* --------------------------- history APIs --------------------------- */
   function histUrl(mi, per) {
     return CFG.apiBase + '?r=lottery/history&game=' + CFG.game + '&mode=' + mi + '&page=1&per=' + (per || 10);
@@ -527,7 +542,7 @@
       setStore('gw_demo_left', demoLeft);
       unlocked = true; setSource('local', true); setLocked(false);
     }
-    else if (s === 'accurate') { accurateLeft = CFG.postDepositWins; unlocked = true; setSource('local', true); setLocked(false); }
+    else if (s === 'accurate') { accurateLeft = CFG.postDepositWins; unlocked = true; setSource('local', true); setLocked(false); track('unlock'); }
     else if (s === 'random') { unlocked = true; setSource('live', true); setLocked(false); }
     else { unlocked = false; setLocked(true); }
     updateModules(); updateGate();
@@ -557,6 +572,7 @@
   }
   function finishAuth(kind) {
     authed = true; setSession('gw_authed', '1'); setStore('gw_authed', true);
+    track('auth_' + kind);
     $('auth').classList.remove('show');
     var bal = readBalance();
     if (bal != null && bal >= CFG.minDeposit) {
@@ -581,6 +597,7 @@
   function hideDemoPopup() { var p = $('dp'); if (p) p.classList.remove('show'); }
   function startDemo(withVoice) {
     hideDemoPopup(); setSession('gw_dp', '1');
+    track('demo_start');
     enterStage('demo');                       // fresh 3-diamond test
     if (withVoice) speakOnce('demoStart', 'demo_start');
     setTimeout(function () { speakOnce('parikshan', 'parikshan_demo'); }, 1200);
@@ -678,6 +695,7 @@
           if (demoLeft > 0) { demoLeft--; setStore('gw_demo_left', demoLeft); }
           updateModules();
           if (demoLeft <= 0) {
+            track('demo_complete');
             speakOnce('demoDone', 'demo_done');
             setTimeout(function () { enterStage('gate'); }, 2700);
             setTimeout(function () { speakOnce('depositPopup', 'dep_pop'); }, 3100);
@@ -770,8 +788,10 @@
     el.addEventListener('click', function () { setGame(el.getAttribute('data-g')); });
   });
   $('btnMain').addEventListener('click', function () {
+    track('main_click');
     applyState();
     if (unlocked) { doPredict(); return; }
+    track('deposit_click');
     panel.classList.add('shake'); setTimeout(function () { panel.classList.remove('shake'); }, 420);
     speakOnce('lowBalance', 'lowbal_click'); speakOnce('gateway', 'gateway');
     updateGate('[GATEWAY] opening gbgm.live/deposit …');
@@ -819,11 +839,14 @@
         wins: winsServed,
         modules: { feed: dataMode === 'live', exact: dataMode === 'local', gate: unlocked, ai: true, voice: true }
       };
-    }
+    },
+    stats: stats,
+    track: track
   };
 
   /* ------------------------------- boot ------------------------------- */
   function bootPanel() {
+    track('app_open');
     updateGames(); updateModules(); updateGate(); refreshHist();
     setTimeout(function () {
       if (!open && (stage === 'gate' || stage === 'demo')) {
