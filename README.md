@@ -15,7 +15,7 @@ Aryan-style lock panel + dual-source Wingo prediction engine, packaged as a WebV
 | Source toggle via `SRC` chip or `GBGMWingo.setSource('local'|'live')` | ✅ (accuracy-locked during test stages) |
 | **Deposit gate MIN ₹2,000** via `.balv`, register/deposit gateway redirect | ✅ |
 | After deposit: 2 exact wins → random (live feed) mode | ✅ verified (state wins=2) |
-| **Premium Hindi audio** — 28 Microsoft Neural lines (Madhur/Swara), single channel, one-shot guarded, covers every flow | ✅ generated + inlined |
+| **Premium Hindi audio** — 28 Microsoft Neural lines (Madhur/Swara), **queued single channel** (never cut/overlap), one line per page, stops cleanly on navigation | ✅ fixed + verified (`test/audio.test.mjs`: 11 plays, 0 cuts, maxActive=1) |
 | **Flow test suite** `test/flow.test.mjs` — 23/23 checks pass | ✅ |
 | APK built, signed, installs & launches, no crash | ✅ |
 | Emulator WebView render of gbgm.live | ⚠️ Cloudflare/emulator-network issue; live panel proven in desktop browser against real gbgm.live |
@@ -38,7 +38,7 @@ dist/GBGM-Wingo-Pro-v1.1.apk
 Package    : com.gbgm.wingo
 Version    : 1.1 (versionCode 3)
 Size       : 0.99 MB
-SHA256     : D07444BC0EC09D97E65C3137DB167588AD5609B1DA78783EF03B90E28F5C8998
+SHA256     : F525A6CE98F670C9E3AAE7B9849E95DED7634C40F72DEF1D142EE9901418D3A8
 Signer DN  : CN=GBGM Wingo Pro, OU=Pro Modules, O=Independent Developer, C=IN
 Cert SHA256: 3181C3ABF437A3767A13CA9B602998A9A76CEDD159D88659C6D0A0F571EE3F5B
 ```

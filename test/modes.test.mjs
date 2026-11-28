@@ -19,28 +19,25 @@ const hashN = (iss, seed) => {
   return (v >>> 0) % 10;
 };
 window.eval(code);
-const results = [];
 (async () => {
   await wait(300);
   sh().getElementById('aDemo').click();
   await wait(700);
   sh().getElementById('dpStart').click();
-  await wait(400);
-  st();
+  await wait(500);
+  const results = [];
   for (let mi = 0; mi <= 3; mi++) {
     window.GBGMWingo.setMode(mi);
-    await wait(200);
-    await wait(2300);
+    await wait(3500);
     const issue = sh().getElementById('pPer').textContent.replace('#', '');
     const ball = sh().getElementById('pBall').textContent;
-    const ok = issue !== '--' && String(ball) === String(hashN(issue, 0));
-    results.push({ mode: mi, dur: st().modeDur, issue, ball, hash: hashN(issue, 0), exact: ok });
-    console.log(`mode ${mi} (dur ${st().modeDur}s): #${issue} ball=${ball} hash=${hashN(issue, 0)} -> ${ok ? 'EXACT' : 'MISMATCH'}`);
-    // consume the demo round
+    const ok = issue !== '--' && String(ball) === String(hashN(issue, mi));
+    results.push({ mode: mi, dur: st().modeDur, open: st().open, unlocked: st().unlocked, stage: st().stage, issue, ball, hash: hashN(issue, mi), exact: ok });
+    console.log(`mode ${mi} (dur ${st().modeDur}s, open=${st().open}, unlocked=${st().unlocked}, stage=${st().stage}): #${issue} ball=${ball} hash=${hashN(issue, mi)} -> ${ok ? 'EXACT' : 'MISMATCH'}`);
     await wait(9000);
   }
   const failed = results.filter((r) => !r.exact);
   console.log('\\n' + (results.length - failed.length) + '/' + results.length + ' modes exact');
-  if (failed.length) { console.log('FAILED modes: ' + failed.map((f) => f.mode).join(',')); process.exit(1); }
+  if (failed.length) { console.log('FAILED modes: ' + failed.map((f) => f.mode).join(',')); console.log(JSON.stringify(failed, null, 2)); process.exit(1); }
   process.exit(0);
 })().catch((e) => { console.error('ERR', e); process.exit(2); });

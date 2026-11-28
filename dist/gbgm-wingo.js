@@ -58,22 +58,37 @@
   var GAMES = ['wingo', 'trxwingo', 'k3', 'd5'];
   var GAME_LABEL = { wingo: 'WIN GO', trxwingo: 'TRX', k3: 'K3', d5: 'D5' };
 
-  /* ---------------------- audio (single channel) ---------------------- */
-  var audioEl = null, audioToken = 0;
+  /* -------- audio: ONE channel, QUEUED (never cut), ONE line per page -------- */
+  // Every line plays fully before the next starts. No two tracks ever overlap.
+  // stopAudio() is only for hard resets (auth / navigation), not between lines.
+  var audioEl = null, audioToken = 0, audioPlaying = false, audioQueue = [];
   function stopAudio() {
-    ++audioToken;
+    ++audioToken;                       // invalidate any pending ended/catch callbacks
     if (audioEl) { try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) {} audioEl = null; }
+    audioPlaying = false;
+    audioQueue.length = 0;              // drop everything waiting -> no leftover voice
+  }
+  function pumpAudio() {
+    if (audioPlaying) return;           // one at a time
+    while (audioQueue.length) {
+      var name = audioQueue.shift(), src = AUDIO[name];
+      if (!src || src.indexOf('__A_') === 0) continue;
+      try {
+        var a = new Audio(src); a.preload = 'auto';
+        var tok = audioToken; audioEl = a; audioPlaying = true;
+        (function (el, t) {
+          function done() { if (t !== audioToken) return; audioEl = null; audioPlaying = false; pumpAudio(); }
+          el.addEventListener('ended', done);
+          var p = el.play();
+          if (p && p.catch) p.catch(done);
+        })(a, tok);
+        return;
+      } catch (e) { audioPlaying = false; }
+    }
   }
   function play(name) {
-    try {
-      var src = AUDIO[name]; if (!src || src.indexOf('__A_') === 0) return;
-      stopAudio();                       // never let two tracks overlap
-      var a = new Audio(src); a.preload = 'auto';
-      var tok = audioToken; audioEl = a;
-      a.addEventListener('ended', function () { if (tok === audioToken) audioEl = null; });
-      var p = a.play();
-      if (p && p.catch) p.catch(function () { if (tok === audioToken) audioEl = null; });
-    } catch (e) {}
+    if (audioQueue.length < 6) audioQueue.push(name);
+    pumpAudio();
   }
   function speakOnce(name, key) {
     if (key) { try { if (sessionStorage.getItem('gw_' + key)) return; sessionStorage.setItem('gw_' + key, '1'); } catch (e) {} }
@@ -526,7 +541,6 @@
     dataMode = v;
     if (!silent) {
       speakOnce(v === 'local' ? 'srcLocal' : 'srcLive', 'src_' + v);
-      if (v === 'local') speakOnce('parikshan', 'parikshan');
     }
     updateModules(); refreshHist();
   }
@@ -552,11 +566,10 @@
     if (stage === 'auth') return;
     var ok = bal != null && bal >= CFG.minDeposit;
     if (ok && stage !== 'accurate' && stage !== 'random') {
-      enterStage('accurate'); speakOnce('unlocked', 'unlocked');
-      setTimeout(function () { speakOnce('balanceCheck', 'balchk'); }, 1400); return;
+      enterStage('accurate'); speakOnce('unlocked', 'unlocked'); return;
     }
     if (!ok && (stage === 'accurate' || stage === 'random')) {
-      enterStage('gate'); speakOnce('lowBalance', 'lowbal_gate'); return;
+      enterStage('gate'); speakOnce('lowBalance', 'gate_voice'); return;
     }
     if (stage === 'demo' && !unlocked) { enterStage('demo'); return; }
     if (stage === 'gate' && unlocked) { enterStage('gate'); }
@@ -578,13 +591,11 @@
     if (bal != null && bal >= CFG.minDeposit) {
       enterStage('accurate'); speakOnce('welcome', 'welcome_' + kind); show(); return;
     }
-    speakOnce('welcome', 'welcome_' + kind);
     show();
     if (getSession('gw_dp') === '1') {
       if (demoLeft > 0) enterStage('demo', true); else enterStage('gate');
-      if (stage === 'demo') setTimeout(function () { speakOnce('parikshan', 'parikshan_demo'); }, 900);
     } else {
-      setTimeout(showDemoPopup, 500);
+      setTimeout(showDemoPopup, 500);   // popup announces itself with ONE line
     }
   }
 
@@ -599,8 +610,7 @@
     hideDemoPopup(); setSession('gw_dp', '1');
     track('demo_start');
     enterStage('demo');                       // fresh 3-diamond test
-    if (withVoice) speakOnce('demoStart', 'demo_start');
-    setTimeout(function () { speakOnce('parikshan', 'parikshan_demo'); }, 1200);
+    if (withVoice) speakOnce('demoStart', 'demo_start');   // ONE line starts the test
     show();
   }
   $('dpStart').addEventListener('click', function () { startDemo(true); });
@@ -665,9 +675,6 @@
       var r = Math.floor(Math.random() * 10);
       ball.textContent = r;
       ball.className = 'ball3d scan ' + (dotClass(r).indexOf('r') === 0 ? 'r' : '');
-      if (steps === 4) speakOnce('analysis1', 'an1_' + predCount);
-      if (steps === 9) speakOnce('analysis2', 'an2_' + predCount);
-      if (steps === 13 && pool.length > 2) speakOnce('streak', 'str_' + predCount);
       scan.textContent = exact
         ? '> verifying seed hash #' + String(target).slice(-5) + ' ...'
         : '> decrypting seed ' + Math.random().toString(16).slice(2, 10) + ' ...';
@@ -681,8 +688,7 @@
         if (exact) {
           cf.textContent = 'accuracy 100% (local engine)';
           scan.textContent = '> EXACT LOCKED ✓ — ' + big + ' #' + String(target).slice(-5);
-          speakOnce('congrats', 'exact_cong_' + target);
-          if (stage === 'demo') speakOnce('win', 'demo_win_' + predCount);
+          if (stage !== 'demo') speakOnce('congrats', 'exact_cong_' + target);
         } else {
           cf.textContent = 'confidence ' + (90 + Math.floor(Math.random() * 9)) + '%';
           scan.textContent = winsServed < CFG.postDepositWins
@@ -696,10 +702,8 @@
           updateModules();
           if (demoLeft <= 0) {
             track('demo_complete');
-            speakOnce('demoDone', 'demo_done');
+            speakOnce('demoDone', 'gate_voice');   // one line only; gate reuses this key
             setTimeout(function () { enterStage('gate'); }, 2700);
-            setTimeout(function () { speakOnce('depositPopup', 'dep_pop'); }, 3100);
-            setTimeout(function () { speakOnce('gateway', 'gateway'); }, 6100);
           } else if (demoLeft === 1) speakOnce('demoLeft1', 'dleft1');
           else if (demoLeft === 2) speakOnce('demoLeft2', 'dleft2');
         } else if (stage === 'accurate') {
@@ -725,10 +729,8 @@
           var hit = real === pendingPred.n, sl = $('pScan');
           if (sl) sl.textContent = '> #' + String(pendingPred.issue).slice(-5) + ' ' +
             (hit ? 'HIT ✓ ' + (pendingPred.mode === 'local' ? '100% EXACT' : 'verified') : 'MISS ✗ recalc');
-          if (hit) {
-            speakOnce('verify', 'verify_' + pendingPred.issue);
-            if (pendingPred.mode === 'local') speakOnce('congrats', 'cong_' + pendingPred.issue);
-          } else speakOnce('caution', 'caution_' + pendingPred.issue);
+          if (hit) speakOnce('verify', 'verify_' + pendingPred.issue);
+          else speakOnce('caution', 'caution_' + pendingPred.issue);
           pendingPred = null;
         }
       }
@@ -777,7 +779,6 @@
   function show() {
     if (!authed) { showAuth(); return; }
     open = true; panel.classList.remove('hide'); panel.classList.add('show'); applyState();
-    if (stage === 'gate') speakOnce('lock', 'lock');
   }
   function hide(silent) { open = false; panel.classList.add('hide'); setTimeout(function () { panel.classList.remove('show', 'hide'); }, 220); }
 
@@ -793,9 +794,12 @@
     if (unlocked) { doPredict(); return; }
     track('deposit_click');
     panel.classList.add('shake'); setTimeout(function () { panel.classList.remove('shake'); }, 420);
-    speakOnce('lowBalance', 'lowbal_click'); speakOnce('gateway', 'gateway');
+    speakOnce('gateway', 'gateway');       // ONE line, then clean navigation
     updateGate('[GATEWAY] opening gbgm.live/deposit …');
-    setTimeout(function () { location.href = (lastBal == null ? CFG.registerUrl : CFG.depositUrl); }, 1600);
+    setTimeout(function () {
+      stopAudio();                         // no voice carried onto register/deposit page
+      location.href = (lastBal == null ? CFG.registerUrl : CFG.depositUrl);
+    }, 1600);
   });
 
   var n = 64;
