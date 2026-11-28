@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pathInterpolator android:controlX1="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0602c9" android:controlY1="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0602cb" android:controlX2="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0602ca" android:controlY2="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0602cc"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

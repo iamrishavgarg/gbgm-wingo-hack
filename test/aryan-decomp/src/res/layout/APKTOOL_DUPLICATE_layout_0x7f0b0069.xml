@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DateTimeView android:textAppearance="@style/APKTOOL_DUPLICATE_style_0x7f1101f1" android:id="@id/APKTOOL_DUPLICATE_id_0x7f0801e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

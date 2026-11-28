@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector android:height="20.0dip" android:width="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_checked="true" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080079" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700a5" app:APKTOOL_DUPLICATE_attr_0x7f030271="0.0dip" app:APKTOOL_DUPLICATE_attr_0x7f030272="20.0dip" />
+    <item android:state_checked="false" android:id="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700a6" app:APKTOOL_DUPLICATE_attr_0x7f030271="0.0dip" app:APKTOOL_DUPLICATE_attr_0x7f030272="20.0dip" />
+    <transition android:drawable="@animator/b" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f080079" />
+    <transition android:drawable="@animator/APKTOOL_DUPLICATE_animator_0x7f020001" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f080079" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" />
+</animated-selector>

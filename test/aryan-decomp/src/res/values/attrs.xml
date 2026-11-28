@@ -1,0 +1,2158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="b" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030001" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030002" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030003" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030004" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030005" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080211" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030006" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030007" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030008" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030009" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03000f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030010" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030011" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030012" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030013" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030014" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030015" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030016" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030017" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030018" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030019" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03001f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030020" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030021" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030022" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030023" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030024" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030025" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030026" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030027" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030028" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030029" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002d" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002e" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03002f">
+        <flag name="b" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080003" value="0x00001000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080004" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080005" value="0x00010000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080007" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08000b" value="0x00000004" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030030" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030031">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080052" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080064" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08007f" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080080" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080084" value="4" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030032" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030033" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030034" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030035">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c2" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801a8" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030036" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030037" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030038">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cd" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bb" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bd" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030039" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003b" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003c" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080089" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b4" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03003f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030040" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030041" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030042" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030043" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030044">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801fb" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030045">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080050" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080051" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f4" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f5" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030046" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030047" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030048" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030049" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004d" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004e" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03004f" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030050" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030051">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030052">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030053">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080001" value="8388693" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080002" value="8388691" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000c" value="8388661" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000d" value="8388659" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030054" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030055" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030056" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030057" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030058" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030059" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03005f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030060" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030061" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030062" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030063" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030064" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030065" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030066">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080182" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030067" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030068" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030069" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006b" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006c" format="reference|dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006d" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006e" format="reference|float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03006f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030070" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030071" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="-1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030072">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08004d" value="0xffffffff" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800ca" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800de" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080173" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801a6" value="0x00000008" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030073" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030074" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030075" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030076" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030077" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030078" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030079" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007b" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03007f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030080" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030081">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c6" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080167" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030082" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030083" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030084" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030085" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030086" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030087" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030088" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030089" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008b" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03008f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030090" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030091" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030092">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080066" value="0x00000050" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080074" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000030" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030093" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030094" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030095" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030096">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030097" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030098" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e6" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b9" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08020c" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030099" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03009f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a2" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a3" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a4" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a6">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a8">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800d5" value="8" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ef" value="4" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300a9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300aa" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ab" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ac" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ad" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ae">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08006f" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800eb" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300af" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b0" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b1" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b2" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b3" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b5" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b6">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300b9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ba" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300bb" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300bc">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080001" value="8388693" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080002" value="8388691" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000c" value="8388661" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000d" value="8388659" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300bd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300be" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300bf" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c0" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c1">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080079" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ed" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801fa" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c3" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c4" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c5" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c8" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300c9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ca" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300cb" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300cc" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300cd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ce" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300cf" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d2" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d3" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d4" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d6" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d7" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300d9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300da" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300db" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300dc" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300dd" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300de" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300df" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e0">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f4" value="0x00000100" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f5" value="0x00001000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ea" value="0x00000011" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ef" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801f0" value="0x00000010" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e2" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e4" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e6" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e7" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300e9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ea" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300eb" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ec" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ed" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ee" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ef" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f2" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f3">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080066" value="0x00000050" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080070" value="0x00000011" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080073" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080074" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00800005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800c5" value="0x00000070" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080182" value="0x00000005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0x00800003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000030" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f4">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08005d" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800bd" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f6" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300f9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300fa" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300fb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300fc" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300fd" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300fe" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0300ff" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030100" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030101" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030102" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030103" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030104" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030105" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030106" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030107" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030108" format="reference|string|integer|boolean|color|float|dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030109" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010d" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03010f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030110" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030111" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030112" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030113" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030114" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030115" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030116" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030117" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030118" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030119" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011d" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03011f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030120" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030121" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030122" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030123" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030124" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030125" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030126" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030127" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030128" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080092" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fb" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030129" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012d" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03012f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030130" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030131" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030132" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030133" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030134" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030135" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030136" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030137" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030138" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030139" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03013f">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080182" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080213" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080214" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030140" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030141" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030142" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030143" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030144" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030145" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030146" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030147" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030148" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030149" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03014f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030150" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030151" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030152" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030153" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030154" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030155" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030156" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030157" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030158" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030159" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03015f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030160" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030161" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030162" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030163" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030164" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030165" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030166" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030167" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030168" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030169" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016c">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016e">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03016f">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030170">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030171" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030172" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030173" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030174" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030175" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030176" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030177" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030178" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030179" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017d" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03017f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030180" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030181">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b0" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030182" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030183" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030184" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030185" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030186" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030187" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030188" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030189" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018b" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018c" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03018f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030190" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030191" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030192" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030193" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030194" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030195" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030196" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030197" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030198" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030199" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019c">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a2" value="0x00000020" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800e0" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801a2" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801a3" value="0x00000002" />
+        <flag name="showTitle" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801fe" value="0x00000001" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019e" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03019f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a1" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a2" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a3" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a7">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800a7" value="7" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800a8" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800a9" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800aa" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ab" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ac" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ad" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ae" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a8" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301a9" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301aa">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080055" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080098" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080171" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080172" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08017e" value="5" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ab" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ac" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ad" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ae" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301af" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b2">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b5" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b7" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301b9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ba" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301bb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301bc" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301bd" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301be" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301bf" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c0" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c2" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c3" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c4" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c5" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c6" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301c9">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08007c" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08008f" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800af" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080170" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ca">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080071" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080072" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c7" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c8" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c9" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cb" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301cb" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301cc">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301cd" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ce" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301cf" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d0" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d1" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d2" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d3" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d4" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d7">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d8" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301d9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301da" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301db" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301dc" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301dd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301de" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301df" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e1" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e2" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e3" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e4" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e5" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e6" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e8" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301e9">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080066" value="0x00000050" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080070" value="0x00000011" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080073" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080074" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00800005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800c5" value="0x00000070" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080182" value="0x00000005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0x00800003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000030" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ea" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301eb" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ec" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ed" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ee" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ef" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f1" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f2" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080107" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080211" value="-2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f4">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080107" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080211" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301f9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301fa" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301fb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301fc" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301fd" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301fe">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0301ff" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030200">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08008d" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b8" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030201">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018b" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801a8" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030202" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030203" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030204" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030205" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030206">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08011f" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014e" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030207" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030208" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030209" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03020f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030210" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030211" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030212" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030213" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030214" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030215" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030216" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030217" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030218" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030219" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03021f" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030220">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030221" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030222">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030223">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030224" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030225" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030226">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030227" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030228">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030229" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022a">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022b" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080060" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022e" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03022f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030230">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030231">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08004c" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080075" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080076" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030232" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030233" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030234" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030235" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030236" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030237">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080056" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080065" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030238" format="integer">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cf" value="-1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030239" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023a" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023b" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023c">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f2" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014e" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023d" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023e" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03023f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030240" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030241" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030242" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030243" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030244" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030245" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030246" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030247" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030248" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030249">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ff" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024a" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024b" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024c" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024d" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03024f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030250" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030251" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030252" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030253" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030254" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030255" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030256" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030257" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030258" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030259" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025b">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800be" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f0" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080168" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025d" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03025f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030260" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030261" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030262" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030263" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030264" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030265" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030266" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030267" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030268" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030269" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03026a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03026b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03026c" format="dimension" />
+    <attr name="icon" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03026e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03026f">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801d8" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801db" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801dc" value="0x00000020" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000010" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030270" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030271" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030272" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030273" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030274" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030275">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030276" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030277" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030278" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030279" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027a">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080048" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080049" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027c" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027d" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027e" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03027f" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030280">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080088" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800a6" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030281">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08004a" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080180" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030282" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030283" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030284" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030285" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030286">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08007f" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08008c" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030287">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ba" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f9" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080183" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bc" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030288" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030289" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028b" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028c" format="reference|dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028d" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03028f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030290" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030291" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030292" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030293" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030294" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030295">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="17" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801be" value="8388627" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ed" value="49" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030296" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030297" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030298">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030299" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029c" format="integer" min="1" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03029f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a0" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a4" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a5" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a6" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a7" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302a9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302aa" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ab" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ac" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ad" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ae" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302af" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b0" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b1" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b2">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08005e" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080098" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016e" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080172" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b5" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b6">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ce" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800d5" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080208" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08020f" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b7" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b8" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302b9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ba" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302bb">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f6" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08019d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801fc" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302bc" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302bd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302be" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302bf" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c1">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08006d" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e1" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e9" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c2" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c4">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080066" value="0x00000050" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080070" value="0x00000011" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080073" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080074" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08007d" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08007e" value="0x00000080" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00800005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800c3" value="0x00000077" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800c4" value="0x00000007" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800c5" value="0x00000070" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080182" value="0x00000005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0x00800003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000030" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c5" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c6">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016b" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080175" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c7" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c8" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302c9" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ca" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302cb" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302cc" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302cd" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ce" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302cf" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d0" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d2" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d3" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d4" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d5" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d6" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d7" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302d9" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302da" format="string|dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080106" value="-3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080107" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080211" value="-2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080212" value="-4" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302db">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080174" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302dc" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="-2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302dd" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="-2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302de" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302df" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e0">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e1" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e2" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e3" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e4" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e5" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e6" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e7" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e8" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302e9" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ea" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302eb" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ec" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ed" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ee" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ef">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016a" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b3" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f0" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f1" format="string|dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080106" value="-3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080107" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080211" value="-2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080212" value="-4" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f2">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080174" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b2" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f3" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="-2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f4" format="dimension">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080210" value="-2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f5" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f6">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08004d" value="0x00000077" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080066" value="0x00000050" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00800005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080182" value="0x00000005" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0x00800003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0x00000030" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f7" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302f9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302fa" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302fb" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302fc" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302fd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302fe" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0302ff" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030300">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="80" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="8388613" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080182" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="8388611" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="48" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030301" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030302" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030303">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08005f" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08006c" value="0x00000100" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080077" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080099" value="0x00000200" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a0" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a1" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800d6" value="0x00000040" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800d7" value="0x00000080" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800d9" value="0x00000400" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800da" value="0x00000020" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800fa" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08017d" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801b9" value="0x00000101" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030304">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080082" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030305">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800bb" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800bc" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800bf" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014b" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08018d" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ab" value="0x00000010" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801ac" value="0x00000020" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030306" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030307">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e3" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ec" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801a7" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080200" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030308" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030309" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03030f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030310" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030311" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030312" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030313" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030314" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030315" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030316" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030317" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030318" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030319" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03031f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030320" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030321" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030322">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080071" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080072" value="7" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c7" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c8" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c9" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cb" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08011c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030323" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030324" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030325" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030326" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030327" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030328" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030329" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03032f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030330" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030331" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030332" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030333" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030334" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030335" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030336" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030337" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030338" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030339" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03033f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030340" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030341" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030342" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030343" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030344" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030345" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030346" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030347" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030348" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030349" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034a" format="reference|string|integer|boolean|color|float|dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034b" format="reference|string|integer|boolean|color|float|dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03034f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030350" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030351" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030352" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030353" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030354" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030355" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030356" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030357" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030358" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030359" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035b" format="reference|string|integer|boolean|color|float|dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03035f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030360" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030361" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030362" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030363" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030364" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030365" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030366" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030367" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030368" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030369" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036b" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036e">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="81" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="17" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="49" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03036f" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030370" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030371" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030372" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030373" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030374" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030375" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030376" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030377" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030378" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030379" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037b">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080006" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080008" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080009" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000a" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037c" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037d" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037e" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03037f" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030380" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030381" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030382" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030383" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030384" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030385" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030386" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030387" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030388" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030389" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038a" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038b" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038c" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038d" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038e" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03038f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030390" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030391" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030392" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030393" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030394" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030395" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030396" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030397" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030398" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030399" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039a">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="-1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b3" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014f" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ad" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08020b" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039b" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039c" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03039f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a0" format="reference|string">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080053" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080067" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b0" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b1" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b2" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080169" value="5" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a1" format="string">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080054" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a2" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a3" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303a9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303aa" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ab" format="reference|string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ac" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ad" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ae" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303af" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b0" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b2" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b3">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080101" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014e" value="0" />
+        <enum name="tabMode" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b6">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a4" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a5" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0801c5" value="0x00000004" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b8" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303b9" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ba">
+        <flag name="b" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080003" value="0x00001000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080004" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080005" value="0x00010000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080007" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08000b" value="0x00000004" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303bb">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b4" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fa" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303bc" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303bd" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303be" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303bf" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c0" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c1">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080031" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080032" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080033" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08019f" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801a0" value="5" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c2">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080058" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080059" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08005a" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080094" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080095" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080149" value="7" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014a" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801c1" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c3" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c4" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c5" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c6" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c7" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c8" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303c9" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ca" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303cb" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303cc" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303cd" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ce" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303cf" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d1" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d2" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d4" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d5" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d6">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d7">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000e" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080063" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cd" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bb" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bd" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d8" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303d9" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303da" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303db" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303dc" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303dd" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303de" format="reference">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08016c" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303df" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e1" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e2">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800d5" value="8" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800ef" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080208" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e8" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303e9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ea" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303eb" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ec" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ed" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ee" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ef" format="reference|string">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080067" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b0" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b1" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b2" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080169" value="5" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f0" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f1" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f3" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f6" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303f9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303fa" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303fb" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303fc" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303fd" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303fe" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0303ff" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030400" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030401" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030402" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030403" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030404" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030405" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030406" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030407" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030408" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030409" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040b" format="reference|string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040c" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040d" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03040f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030410" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030411" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030412" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030413" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030414" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030415" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030416" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030417" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030418" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030419" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03041f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030420" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030421" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030422" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030423" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030424" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030425" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030426" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030427">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080091" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080186" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030428" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030429" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042a" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042b" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042c" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042d" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042e" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03042f" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030430" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030431" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030432">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f0" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080168" value="1" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030433">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08004f" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080081" value="0x00000008" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800e7" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080148" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08020d" value="0x00000004" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030434" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030435">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080062" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="0x00000004" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08011e" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030436" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030437" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030438" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030439" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03043f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030440" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030441" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030442" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030443" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030444" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030445" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030446" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030447" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030448" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030449" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044a" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044b" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03044f">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080068" value="0x00000003" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080069" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08006a" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080169" value="0x00000000" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030450" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030451" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030452" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030453" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030454" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030455" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030456" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030457" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030458" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030459" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045b">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080071" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080072" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c7" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c8" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c9" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cb" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045d">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03045f" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030460" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030461" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030462" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030463" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030464" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030465" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030466" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030467" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030468" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030469" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046c" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046d" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03046f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030470" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030471" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030472" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030473" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030474" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030475" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030476" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030477" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030478" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030479" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047a" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047c" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03047f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030480" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030481" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030482" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030483" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030484" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030485" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030486">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c3" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030487" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030488">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030489" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048a" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048b">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b7" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c2" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048d" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048e">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080070" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801c2" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03048f" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030490" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030491" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030492" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030493">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080057" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800cc" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080191" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030494" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030495" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030496" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030497" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030498" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030499" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049c" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03049f" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a0" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a2" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a3" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a4">
+        <enum name="layout" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080178" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801bf" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801c0" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a5" format="reference|boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304a9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304aa" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ab" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ac" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ad" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ae" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304af" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304b9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ba" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304bb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304bc" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304bd" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304be" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304bf" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304c9" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ca" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304cb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304cc" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304cd" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ce" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304cf" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d0" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d1" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d2" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d3" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d7" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304d9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304da" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304db" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304dc" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304dd" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304de" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304df" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e0" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e1" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e2" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e3" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e4" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e5" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e7" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e8" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304e9" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ea" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304eb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ec" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ed" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ee" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ef" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f0" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f1" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f2" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f3">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800d1" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f4" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f5" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f6" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f7" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f8" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304f9" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304fa" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304fb" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304fc" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304fd" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304fe">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f0304ff" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030500" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030501" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030502" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030503" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030504">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030505" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030506" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030507" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030508" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030509" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050c">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050e" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03050f">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08005b" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08005c" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800dc" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030510" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030511" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030512">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030513" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030514" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030515" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030516">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800c2" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018b" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030517" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030518" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030519" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051d" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051e" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03051f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030520" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030521" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030522">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080104" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08011e" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030523" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030524" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030525" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030526" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030527" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030528" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030529" format="reference|color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052a" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052b" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052c" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052d" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03052f">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080066" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800b9" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800f8" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08011e" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080182" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801ba" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801eb" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030530" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030531" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030532" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030533" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030534" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030535" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030536" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030537" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030538" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030539">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053b" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053e" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03053f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030540" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030541" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030542" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030543" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030544" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030545" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030546" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030547" format="color" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030548">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080047" value="16" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08013d" value="14" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018c" value="15" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b6" value="9" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b7" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b8" value="3" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030549" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054a" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054b" format="string">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08000f" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080094" value="2" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800fe" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b9" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054c">
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080061" value="0x00000001" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f0800a3" value="0x00000002" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f08014d" value="0x00000000" />
+        <flag name="APKTOOL_DUPLICATE_id_0x7f080155" value="0x00000004" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054d" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03054f" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030550" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030551" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030552" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030553" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030554" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030555" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030556" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030557" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030558" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030559" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055a" format="string" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055b">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08004e" value="1" />
+        <enum name="currentState" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014c" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055c" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055d" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055e" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03055f">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0800e8" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08014e" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030560" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030561" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030562" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030563" format="integer" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030564" format="float|dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030565" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030566" format="float" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030567" format="string">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080067" value="6" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08008b" value="5" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080181" value="4" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f08018a" value="3" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801a5" value="0" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801b5" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f0801f9" value="2" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030568" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030569">
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080171" value="1" />
+        <enum name="APKTOOL_DUPLICATE_id_0x7f080177" value="0" />
+    </attr>
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056a" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056b" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056c" format="dimension" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056d" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056e" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03056f" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030570" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030571" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030572" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030573" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030574" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030575" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030576" format="dimension|fraction" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030577" format="boolean" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030578" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f030579" format="reference" />
+    <attr name="APKTOOL_DUPLICATE_attr_0x7f03057a" format="reference" />
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080134" android:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060363" android:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060363" android:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060363" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060363" android:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060363" style="?APKTOOL_DUPLICATE_attr_0x7f03033a">
+        <FrameLayout android:id="@id/APKTOOL_DUPLICATE_id_0x7f080136" android:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060369" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06036c" android:layout_height="0.0dip" android:layout_weight="1.0" android:importantForAccessibility="yes" android:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060369">
+            <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0b005e" />
+            <include layout="@layout/mtrl_picker_header_selection_text" />
+        </FrameLayout>
+        <include layout="@layout/mtrl_picker_header_toggle" />
+    </LinearLayout>
+    <View android:layout_gravity="end" android:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060365" android:layout_height="fill_parent" style="?APKTOOL_DUPLICATE_attr_0x7f030339" />
+</merge>

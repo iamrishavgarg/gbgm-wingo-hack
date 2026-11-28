@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700db"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="@string/APKTOOL_DUPLICATE_string_0x7f100077" android:animation="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07001a" />
+    <target android:name="@string/APKTOOL_DUPLICATE_string_0x7f100077" android:animation="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07001b" />
+    <target android:name="@string/APKTOOL_DUPLICATE_string_0x7f100079" android:animation="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07001c" />
+</animated-vector>

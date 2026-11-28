@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:id="@id/APKTOOL_DUPLICATE_id_0x7f08013f" android:duplicateParentState="true" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603b5">
+        <FrameLayout android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080140" android:duplicateParentState="true" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f08013e" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080142" android:duplicateParentState="true" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080141" android:duplicateParentState="true" android:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603b4" android:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603b4" android:contentDescription="@null" />
+            </LinearLayout>
+        </FrameLayout>
+        <com.google.android.material.internal.BaselineLayout android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080143" android:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603b6" android:duplicateParentState="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060293">
+            <TextView android:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603b7" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080145" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06029d" android:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06029d" />
+            <TextView android:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0603af" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080144" android:visibility="invisible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06029d" android:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06029d" />
+        </com.google.android.material.internal.BaselineLayout>
+    </LinearLayout>
+</merge>

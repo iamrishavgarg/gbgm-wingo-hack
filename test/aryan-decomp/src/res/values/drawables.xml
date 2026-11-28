@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f0700c2">@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700c4</item>
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f0700c3">@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700c1</item>
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f0700f6">#3333b5e5</item>
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f0700f7">#0cffffff</item>
+</resources>

@@ -15,7 +15,9 @@ Aryan-style lock panel + dual-source Wingo prediction engine, packaged as a WebV
 | Source toggle via `SRC` chip or `GBGMWingo.setSource('local'|'live')` | ✅ (accuracy-locked during test stages) |
 | **Deposit gate MIN ₹2,000** via `.balv`, register/deposit gateway redirect | ✅ |
 | After deposit: 2 exact wins → random (live feed) mode | ✅ verified (state wins=2) |
-| **Premium Hindi audio** — 28 Microsoft Neural lines (Madhur/Swara), **queued single channel** (never cut/overlap), one line per page, stops cleanly on navigation | ✅ fixed + verified (`test/audio.test.mjs`: 11 plays, 0 cuts, maxActive=1) |
+| **4 core premium Hindi lines** (register / demo / deposit / win) — old 28-line set REMOVED, queued single channel, never cut/overlap, stops on navigation | ✅ verified (`audio.test.mjs`: 5 plays, 0 cuts, maxActive=1) |
+| **BOOT = AUTH only** — no demo popup at startup; ◆◆◆ test opens only after register/login | ✅ verified (`flow.test.mjs`: 25/25) |
+| **Deposit prompt** shows ₹2000 + "algorithm activate → winning milegi" written inside panel | ✅ |
 | **Flow test suite** `test/flow.test.mjs` — 23/23 checks pass | ✅ |
 | APK built, signed, installs & launches, no crash | ✅ |
 | Emulator WebView render of gbgm.live | ⚠️ Cloudflare/emulator-network issue; live panel proven in desktop browser against real gbgm.live |
@@ -37,15 +39,15 @@ AUTH (register / login / ◆◆◆ free test)
 dist/GBGM-Wingo-Pro-v1.1.apk
 Package    : com.gbgm.wingo
 Version    : 1.1 (versionCode 3)
-Size       : 0.99 MB
-SHA256     : F525A6CE98F670C9E3AAE7B9849E95DED7634C40F72DEF1D142EE9901418D3A8
+Size       : 0.36 MB
+SHA256     : 909619CC2F3F83A76FD7A2052235A1632C7B3824AFB6198300E85790036BBA6D
 Signer DN  : CN=GBGM Wingo Pro, OU=Pro Modules, O=Independent Developer, C=IN
 Cert SHA256: 3181C3ABF437A3767A13CA9B602998A9A76CEDD159D88659C6D0A0F571EE3F5B
 ```
 
 - Base: PakBaazi WebView wrapper, **fully repackaged** to `com.gbgm.wingo` (smali, manifest, R class, JS bridge `GBGMApp`)
 - `START_URL = https://gbgm.live/login`, host allowlist `gbgm.live`
-- Injected asset `assets/pb-inject.js` = `dist/gbgm-wingo.js` (1,369,392 bytes, 28 audio tracks inlined)
+- Injected asset `assets/pb-inject.js` = `dist/gbgm-wingo.js` (284,252 bytes, 4 core audio tracks inlined)
 - Label `GBGM Wingo Pro`, UA `GBGMApp/1.0`
 - Signed with a dedicated release keystore: `release/gbgm-wingo-release.jks`
 - ⚠️ `release/signing.env` contains local signing credentials — **never commit/upload it**.
@@ -86,14 +88,14 @@ During `demo` / `accurate` stages `setSource('live')` is ignored — the accurac
 │   ├── gbgm-wingo.js            built inject (premium audio inlined)
 │   └── GBGM-Wingo-Pro-v1.1.apk  release-signed APK (com.gbgm.wingo)
 ├── audio/                       original Google-TTS fallback tracks
-├── audio-premium/               28 neural Hindi tracks (Swara/Madhur)
+├── audio-core/                  4 core neural Hindi tracks (register / demo / deposit / win)
 ├── apk-build/                   patched decompiled APK source (renamed package)
 ├── release/                     release keystore + local signing.env (do not commit)
 ├── demo/index.html              local module test shell
 ├── test/flow.test.mjs           headless 23-check flow test (jsdom)
 ├── index.html                   GitHub Pages landing page (APK download)
 └── tools/
-    ├── make-premium-audio.py    Edge neural voice generator
+    ├── make-core-audio.py       Edge neural voice generator (4 core lines)
     ├── make-audio.mjs           legacy Google TTS fallback
     ├── build.mjs                src + premium audio -> dist/gbgm-wingo.js
     ├── patch-apk.mjs            base -> apk-build (rename package, gbgm.live, inject)
@@ -103,7 +105,7 @@ During `demo` / `accurate` stages `setSource('live')` is ignored — the accurac
 ## Rebuild
 
 ```bash
-python tools/make-premium-audio.py   # optional: regenerate 28 neural tracks
+python tools/make-core-audio.py       # optional: regenerate 4 core neural tracks
 node tools/build.mjs
 node tools/patch-apk.mjs
 java -jar apktool.jar b apk-build -o dist/GBGM-Wingo-Pro-unsigned.apk

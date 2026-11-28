@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_checked="true" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080079" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d8" />
+    <item android:id="@id/APKTOOL_DUPLICATE_id_0x7f0800ed" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d8" app:APKTOOL_DUPLICATE_attr_0x7f030465="true" />
+    <item android:state_checked="false" android:id="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d9" />
+    <transition android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700c9" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f080079" />
+    <transition android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d1" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f080079" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" />
+    <transition android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700c9" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f0800ed" />
+    <transition android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d1" android:toId="@id/APKTOOL_DUPLICATE_id_0x7f0800ed" android:fromId="@id/APKTOOL_DUPLICATE_id_0x7f0801fa" />
+</animated-selector>

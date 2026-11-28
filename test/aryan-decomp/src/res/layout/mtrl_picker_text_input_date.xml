@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_DUPLICATE_id_0x7f08012d" android:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06035a" android:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060377" android:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06035a" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textfield.TextInputLayout android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080138" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060326" android:minWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060328">
+        <com.google.android.material.textfield.TextInputEditText android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/APKTOOL_DUPLICATE_string_0x7f10009e" android:inputType="date" android:imeOptions="flagNoExtractUi" />
+    </com.google.android.material.textfield.TextInputLayout>
+</FrameLayout>

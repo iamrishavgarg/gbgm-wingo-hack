@@ -37,8 +37,10 @@ window.eval(code);
 (async () => {
   await wait(400);
 
-  // 1. AUTH screen with the 3-diamond CTA
+  // 1. AUTH screen with the 3-diamond CTA — and NO auto demo popup at startup
   check('auth screen visible', sh().getElementById('auth').classList.contains('show'));
+  check('NO demo popup at boot', !sh().getElementById('dp').classList.contains('show'));
+  check('stage stays auth at boot', state().stage === 'auth', 'stage=' + state().stage);
   check('DEMO button says 3 FREE DIAMOND TEST',
     /3 FREE DIAMOND TEST/.test(sh().getElementById('aDemo').textContent));
 

@@ -12,18 +12,13 @@
   if (window.__GBGM_WINGO__) return;
   window.__GBGM_WINGO__ = true;
 
+  /* FOUR core lines only — one per function: register / demo / deposit / win.
+   * Old 28-line set removed. Each plays ONCE, queued, never overlapping. */
   var AUDIO = {
-    boot: '__A_BOOT__', lock: '__A_LOCK__', register: '__A_REGISTER__',
-    lowBalance: '__A_LOWBAL__', unlocked: '__A_UNLOCKED__', predict: '__A_PREDICT__',
-    win: '__A_WIN__', depositNow: '__A_DEPOSIT__', verify: '__A_VERIFY__',
-    gateway: '__A_GATEWAY__', srcLocal: '__A_SRCLOCAL__', srcLive: '__A_SRCLIVE__',
-    parikshan: '__A_PARIKSHAN__', welcome: '__A_WELCOME__',
-    analysis1: '__A_ANALYSIS1__', analysis2: '__A_ANALYSIS2__', streak: '__A_STREAK__',
-    modeSwitch: '__A_MODESW__', balanceCheck: '__A_BALCHK__', congrats: '__A_CONGRATS__',
-    caution: '__A_CAUTION__', exact: '__A_EXACT__',
-    demoPopup: '__A_DEMPOPUP__', demoStart: '__A_DEMOSTART__',
-    demoLeft2: '__A_DEMLEFT2__', demoLeft1: '__A_DEMLEFT1__',
-    demoDone: '__A_DEMODONE__', depositPopup: '__A_DEPOSITPOPUP__'
+    register: '__A_REGISTER__',
+    demo: '__A_DEMO__',
+    deposit: '__A_DEPOSIT__',
+    win: '__A_WIN__'
   };
 
   var script = document.currentScript || null;
@@ -253,9 +248,10 @@
   @keyframes pulse{0%,100%{box-shadow:0 0 8px #ff2d5599,inset 0 0 10px #ff2d5533}50%{box-shadow:0 0 22px #ff2d55ee,inset 0 0 20px #ff2d5566}}
 
   /* ---- panel ---- */
-  .panel{position:fixed;left:50%;top:16%;transform:translateX(-50%);width:min(348px,93vw);pointer-events:auto;
+  .panel{position:fixed;left:50%;top:10%;transform:translateX(-50%);width:min(348px,93vw);pointer-events:auto;
+    max-height:calc(100vh - 20px);overflow-y:auto;-webkit-overflow-scrolling:touch;
     background:linear-gradient(180deg,#160309,#0a0204);border:1.5px solid #ff2d55;border-radius:11px;
-    box-shadow:0 0 0 1px #ff2d5533,0 0 30px #ff2d5566,0 24px 60px #000d;overflow:hidden;display:none}
+    box-shadow:0 0 0 1px #ff2d5533,0 0 30px #ff2d5566,0 24px 60px #000d;display:none}
   .panel.show{display:block;animation:pop .32s cubic-bezier(.2,.9,.25,1.1) both}
   @keyframes pop{from{opacity:0;transform:translateX(-50%) scale(.92) translateY(-8px)}to{opacity:1;transform:translateX(-50%) scale(1) translateY(0)}}
   .panel.hide{animation:hideOut .22s ease both}
@@ -291,6 +287,10 @@
   .foot{text-align:center;font:10.5px/1 ui-monospace;color:#ff8fa3;letter-spacing:.07em;padding:2px 0 4px}
   .foot b{color:#ff5c7a}
   .gate{text-align:center;font:9px/1.35 ui-monospace;letter-spacing:.04em;color:#ffb02e;background:#1a0f02;border:1px dashed #ffb02e55;border-radius:4px;padding:5px 6px;margin:2px 0 8px}
+.depnote{display:none;text-align:center;font:10px/1.5 ui-monospace;color:#ffe9b0;background:linear-gradient(180deg,#2a0a12,#120307);border:1px solid #ff2d5566;border-radius:6px;padding:8px;margin:2px 0 8px}
+.depnote.on{display:block}
+.depnote b{color:#ffd166}
+.depnote .ok{color:#12d178;font-weight:800}
   .gate.live{color:#12d178;background:#04150b;border-color:#12d17855}
 
   .pred{display:none}.pred.on{display:block}.lock-view.off{display:none}
@@ -409,6 +409,11 @@
               <div class="row"><b>$</b><span>Old Accounts:</span><span class="bad">BLOCKED [403]</span></div>
             </div>
             <div class="gate" id="gate">[GATEWAY] gbgm.live/deposit • MIN ₹${CFG.minDeposit}</div>
+            <div class="depnote" id="depNote">
+              <b>₹${CFG.minDeposit} DEPOSIT CONFIRM KAREIN</b><br>
+              Amount deposit karte hi <span class="ok">hack ka algorithm poori tarah chalega</span> aur aapko <span class="ok">WINNING</span> milegi.<br>
+              Confirm ke baad panel automatically unlock ho jayega.
+            </div>
             <div class="sep"></div>
             <div class="foot"><b>[</b> Deposit ₹${CFG.minDeposit}+ Unlock Pro Modules <b>]</b></div>
           </div>
@@ -532,6 +537,7 @@
     var g = $('gate'); if (!g) return;
     g.textContent = status || ('[GATEWAY] gbgm.live/deposit • MIN ₹' + CFG.minDeposit);
     g.classList.toggle('live', unlocked || stage === 'demo');
+    var dn = $('depNote'); if (dn) dn.classList.toggle('on', stage === 'gate');
   }
   function setSource(mode, silent) {
     var v = (mode === 'local' || mode === 'live') ? mode : 'live';
@@ -540,13 +546,13 @@
     if (v === dataMode) { updateModules(); return; }
     dataMode = v;
     if (!silent) {
-      speakOnce(v === 'local' ? 'srcLocal' : 'srcLive', 'src_' + v);
+      /* source switch: text only, no audio */
     }
     updateModules(); refreshHist();
   }
   function setGame(g) {
     if (GAMES.indexOf(g) < 0) return;
-    CFG.game = g; updateGames(); speakOnce('modeSwitch', 'game_' + g);
+    CFG.game = g; updateGames();
     refreshHist(); if (unlocked && stage !== 'gate' && stage !== 'auth') doPredict();
   }
   function enterStage(s, keepDemo) {
@@ -566,10 +572,10 @@
     if (stage === 'auth') return;
     var ok = bal != null && bal >= CFG.minDeposit;
     if (ok && stage !== 'accurate' && stage !== 'random') {
-      enterStage('accurate'); speakOnce('unlocked', 'unlocked'); return;
+      enterStage('accurate'); return;
     }
     if (!ok && (stage === 'accurate' || stage === 'random')) {
-      enterStage('gate'); speakOnce('lowBalance', 'gate_voice'); return;
+      enterStage('gate'); speakOnce('deposit', 'deposit_gate'); return;
     }
     if (stage === 'demo' && !unlocked) { enterStage('demo'); return; }
     if (stage === 'gate' && unlocked) { enterStage('gate'); }
@@ -581,7 +587,7 @@
     n.textContent = t; n.className = 'anote' + (isErr ? ' err' : '');
   }
   function showAuth() {
-    authed = false; $('auth').classList.add('show'); stopAudio(); speakOnce('boot', 'boot');
+    authed = false; $('auth').classList.add('show'); stopAudio();
   }
   function finishAuth(kind) {
     authed = true; setSession('gw_authed', '1'); setStore('gw_authed', true);
@@ -589,7 +595,7 @@
     $('auth').classList.remove('show');
     var bal = readBalance();
     if (bal != null && bal >= CFG.minDeposit) {
-      enterStage('accurate'); speakOnce('welcome', 'welcome_' + kind); show(); return;
+      enterStage('accurate'); show(); return;
     }
     show();
     if (getSession('gw_dp') === '1') {
@@ -603,14 +609,14 @@
   function showDemoPopup() {
     var p = $('dp'); if (!p) return;
     p.classList.add('show');
-    speakOnce('demoPopup', 'dp_seen');
+    speakOnce('demo', 'demo_popup');
   }
   function hideDemoPopup() { var p = $('dp'); if (p) p.classList.remove('show'); }
   function startDemo(withVoice) {
     hideDemoPopup(); setSession('gw_dp', '1');
     track('demo_start');
     enterStage('demo');                       // fresh 3-diamond test
-    if (withVoice) speakOnce('demoStart', 'demo_start');   // ONE line starts the test
+    if (withVoice) speakOnce('demo', 'demo_start');   // ONE line starts the test
     show();
   }
   $('dpStart').addEventListener('click', function () { startDemo(true); });
@@ -632,7 +638,7 @@
       authNote('Galat password. Dobara try karein ya DEMO use karein.', true);
       $('auth').querySelector('.authcard').classList.add('shake');
       setTimeout(function () { $('auth').querySelector('.authcard').classList.remove('shake'); }, 420);
-      speakOnce('lowBalance', 'badpass'); return;
+      return;
     }
     users[u] = p || '1234'; setStore('gw_users', users);
     finishAuth('login');
@@ -663,7 +669,7 @@
     var guess = exact
       ? localDraw(target, curMode.mi)
       : (pool.length ? pool[Math.floor(Math.random() * pool.length)] : Math.floor(Math.random() * 10));
-    speakOnce('predict', 'pred_' + target + '_' + predCount);
+    /* prediction: text only, no audio */
     scan.textContent = exact
       ? '> LOCAL ENGINE • exact draw for #' + String(target).slice(-5)
       : '> AI-PATTERN • scanning last ' + pool.length + ' rounds ...';
@@ -688,7 +694,7 @@
         if (exact) {
           cf.textContent = 'accuracy 100% (local engine)';
           scan.textContent = '> EXACT LOCKED ✓ — ' + big + ' #' + String(target).slice(-5);
-          if (stage !== 'demo') speakOnce('congrats', 'exact_cong_' + target);
+          speakOnce('win', 'win_' + target);   // the ONE win line, per successful round
         } else {
           cf.textContent = 'confidence ' + (90 + Math.floor(Math.random() * 9)) + '%';
           scan.textContent = winsServed < CFG.postDepositWins
@@ -702,15 +708,14 @@
           updateModules();
           if (demoLeft <= 0) {
             track('demo_complete');
-            speakOnce('demoDone', 'gate_voice');   // one line only; gate reuses this key
+            speakOnce('deposit', 'deposit_gate');   // one line only; gate reuses this key
             setTimeout(function () { enterStage('gate'); }, 2700);
-          } else if (demoLeft === 1) speakOnce('demoLeft1', 'dleft1');
-          else if (demoLeft === 2) speakOnce('demoLeft2', 'dleft2');
+          } else if (demoLeft === 1 || demoLeft === 2) { /* counter only, no audio */ }
         } else if (stage === 'accurate') {
           if (accurateLeft > 0) { accurateLeft--; winsServed++; }
           updateModules();
           if (accurateLeft <= 0) {
-            speakOnce('modeSwitch', 'random_mode');
+            /* random mode switch: text only */
             setTimeout(function () { enterStage('random'); }, 1300);
           }
         }
@@ -729,8 +734,7 @@
           var hit = real === pendingPred.n, sl = $('pScan');
           if (sl) sl.textContent = '> #' + String(pendingPred.issue).slice(-5) + ' ' +
             (hit ? 'HIT ✓ ' + (pendingPred.mode === 'local' ? '100% EXACT' : 'verified') : 'MISS ✗ recalc');
-          if (hit) speakOnce('verify', 'verify_' + pendingPred.issue);
-          else speakOnce('caution', 'caution_' + pendingPred.issue);
+          /* verification shown in text; win line already played on the call */
           pendingPred = null;
         }
       }
@@ -794,7 +798,7 @@
     if (unlocked) { doPredict(); return; }
     track('deposit_click');
     panel.classList.add('shake'); setTimeout(function () { panel.classList.remove('shake'); }, 420);
-    speakOnce('gateway', 'gateway');       // ONE line, then clean navigation
+    speakOnce('deposit', 'deposit_gate');  // ONE line, then clean navigation
     updateGate('[GATEWAY] opening gbgm.live/deposit …');
     setTimeout(function () {
       stopAudio();                         // no voice carried onto register/deposit page
@@ -828,7 +832,7 @@
     auth: function (kind) { finishAuth(kind === 'login' ? 'login' : 'demo'); },
     setMode: function (i) {
       if (i >= 0 && i < 4) {
-        curMode = MODES[i]; speakOnce('modeSwitch', 'modesw_' + i);
+        curMode = MODES[i];
         if (unlocked && open) startPrediction();
       }
     },
@@ -859,19 +863,14 @@
       }
     }, 1200);
   }
+  /* BOOT = AUTH only. No demo popup, no auto-unlock until register/login. */
   function resolveBootStage() {
     var bal = readBalance();
     if (bal != null && bal >= CFG.minDeposit) { enterStage('accurate'); return; }
     if (getSession('gw_dp') === '1') {
       if (demoLeft > 0) enterStage('demo', true); else enterStage('gate');
-      return;
     }
-    setTimeout(showDemoPopup, 900);            // announce ◆◆◆ test this session
+    // otherwise stay in AUTH — the ◆◆◆ popup ONLY opens after an explicit login/register
   }
-  if (getSession('gw_authed') === '1' || getStore('gw_authed', false)) {
-    authed = true; $('auth').classList.remove('show');
-    resolveBootStage(); bootPanel();
-  } else {
-    showAuth();
-  }
+  showAuth();   // always present the auth screen first, every launch
 })();

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0b0043" />
+    <include android:id="@id/APKTOOL_DUPLICATE_id_0x7f08010f" android:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060312" android:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06030f" android:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060310" layout="@layout/material_clock_period_toggle" />
+</LinearLayout>

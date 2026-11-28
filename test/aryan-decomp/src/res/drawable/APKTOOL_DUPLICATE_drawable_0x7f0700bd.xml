@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <padding android:top="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060314" android:bottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060314" />
+    <size android:width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060315" />
+    <solid android:color="?APKTOOL_DUPLICATE_attr_0x7f030120" />
+</shape>

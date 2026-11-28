@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" android:state_hovered="true">
+        <objectAnimator android:interpolator="?APKTOOL_DUPLICATE_attr_0x7f030391" android:duration="?APKTOOL_DUPLICATE_attr_0x7f030387" android:valueTo="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600f0" android:valueType="floatType" android:propertyName="translationZ" android:startDelay="?APKTOOL_DUPLICATE_attr_0x7f030384" />
+    </item>
+    <item android:state_enabled="true" app:APKTOOL_DUPLICATE_attr_0x7f030463="true">
+        <objectAnimator android:interpolator="?APKTOOL_DUPLICATE_attr_0x7f030391" android:duration="?APKTOOL_DUPLICATE_attr_0x7f030387" android:valueTo="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ea" android:valueType="floatType" android:propertyName="translationZ" android:startDelay="?APKTOOL_DUPLICATE_attr_0x7f030384" />
+    </item>
+    <item android:state_enabled="true">
+        <objectAnimator android:interpolator="?APKTOOL_DUPLICATE_attr_0x7f030391" android:duration="?APKTOOL_DUPLICATE_attr_0x7f030381" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="translationZ" />
+    </item>
+    <item>
+        <objectAnimator android:duration="0" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="translationZ" />
+    </item>
+</selector>

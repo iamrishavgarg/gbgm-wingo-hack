@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.divider.MaterialDivider android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06027f" android:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06027e" android:filterTouchesWhenObscured="true" app:APKTOOL_DUPLICATE_attr_0x7f0301a0="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06027d" app:APKTOOL_DUPLICATE_attr_0x7f0301a1="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06027d"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

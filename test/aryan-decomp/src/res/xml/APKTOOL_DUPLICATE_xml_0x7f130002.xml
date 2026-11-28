@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_pressed="true" app:APKTOOL_DUPLICATE_attr_0x7f03041a="?APKTOOL_DUPLICATE_attr_0x7f030154" />
+    <item android:state_checked="true" app:APKTOOL_DUPLICATE_attr_0x7f03041a="?APKTOOL_DUPLICATE_attr_0x7f030152" />
+    <item app:APKTOOL_DUPLICATE_attr_0x7f03041a="?APKTOOL_DUPLICATE_attr_0x7f030153" />
+</selector>

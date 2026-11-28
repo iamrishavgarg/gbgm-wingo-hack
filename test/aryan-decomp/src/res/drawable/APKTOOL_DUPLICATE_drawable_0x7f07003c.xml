@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06002d" android:insetRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06002d" android:insetTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06002e" android:insetBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06002c"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <selector>
+        <item android:state_enabled="false">
+            <nine-patch android:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070072" android:tint="?APKTOOL_DUPLICATE_attr_0x7f030105" android:alpha="?android:disabledAlpha" />
+        </item>
+        <item android:state_focused="false" android:state_pressed="false">
+            <nine-patch android:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070072" android:tint="?APKTOOL_DUPLICATE_attr_0x7f030105" />
+        </item>
+        <item>
+            <nine-patch android:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070071" android:tint="?APKTOOL_DUPLICATE_attr_0x7f030103" />
+        </item>
+    </selector>
+</inset>

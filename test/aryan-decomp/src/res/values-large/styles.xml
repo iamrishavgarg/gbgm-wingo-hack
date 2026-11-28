@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f110055" parent="@style/APKTOOL_DUPLICATE_style_0x7f110053" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f11005c" parent="@style/APKTOOL_DUPLICATE_style_0x7f11005a" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f110061" parent="@style/APKTOOL_DUPLICATE_style_0x7f110060" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f110067" parent="@style/APKTOOL_DUPLICATE_style_0x7f110066" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f110071" parent="@style/APKTOOL_DUPLICATE_style_0x7f11006f" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f11007b" parent="@style/APKTOOL_DUPLICATE_style_0x7f110079" />
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/APKTOOL_DUPLICATE_id_0x7f080117" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.helper.widget.Flow android:orientation="horizontal" android:id="@id/APKTOOL_DUPLICATE_id_0x7f080109" android:layout_width="0.0dip" android:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06030f" app:APKTOOL_DUPLICATE_attr_0x7f030143="material_clock_display,material_clock_period_toggle" app:APKTOOL_DUPLICATE_attr_0x7f030225="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060310" app:APKTOOL_DUPLICATE_attr_0x7f0302d5="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302e9="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302ed="APKTOOL_DUPLICATE_id_0x7f08016c" />
+    <include android:id="@id/APKTOOL_DUPLICATE_id_0x7f080108" layout="@layout/material_clock_display" />
+    <include android:id="@id/APKTOOL_DUPLICATE_id_0x7f08010f" layout="@layout/material_clock_period_toggle" />
+    <com.google.android.material.timepicker.ClockFaceView android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f08010a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" app:APKTOOL_DUPLICATE_attr_0x7f0302d5="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302e9="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302ec="@id/APKTOOL_DUPLICATE_id_0x7f080109" />
+</merge>

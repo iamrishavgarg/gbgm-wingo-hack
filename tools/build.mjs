@@ -3,37 +3,31 @@ import path from 'node:path';
 
 const ROOT = 'C:/Users/RISHAV GARG/Projects/_hacks/gbgm-wingo-hack';
 const src = fs.readFileSync(path.join(ROOT, 'src/inject.src.js'), 'utf8');
-const premiumDir = path.join(ROOT, 'audio-premium');
-const fallbackDir = path.join(ROOT, 'audio');
+const audioDir = path.join(ROOT, 'audio-core');   // ONLY 4 function-based lines
 
 function uri(name) {
-  const p = path.join(premiumDir, name + '.mp3');
-  const f = path.join(fallbackDir, name + '.mp3');
-  const file = fs.existsSync(p) ? p : f;
+  const file = path.join(audioDir, name + '.mp3');
   if (!fs.existsSync(file)) throw new Error('missing audio: ' + name);
   const b = fs.readFileSync(file);
   return 'data:audio/mpeg;base64,' + b.toString('base64');
 }
 
+// exactly 4 tokens -> 4 audios. All other __A_* tokens must be gone from source.
 const map = {
-  '__A_BOOT__': 'boot', '__A_LOCK__': 'lock', '__A_REGISTER__': 'register',
-  '__A_LOWBAL__': 'low-balance', '__A_UNLOCKED__': 'unlocked', '__A_PREDICT__': 'predict',
-  '__A_WIN__': 'win', '__A_DEPOSIT__': 'deposit-now', '__A_VERIFY__': 'verify',
-  '__A_GATEWAY__': 'gateway', '__A_SRCLOCAL__': 'source-local', '__A_SRCLIVE__': 'source-live',
-  '__A_PARIKSHAN__': 'parikshan', '__A_WELCOME__': 'welcome',
-  '__A_ANALYSIS1__': 'analysis-1', '__A_ANALYSIS2__': 'analysis-2', '__A_STREAK__': 'streak',
-  '__A_MODESW__': 'mode-switch', '__A_BALCHK__': 'balance-check', '__A_CONGRATS__': 'congrats',
-  '__A_CAUTION__': 'caution', '__A_EXACT__': 'exact',
-  '__A_DEMPOPUP__': 'demo-popup', '__A_DEMOSTART__': 'demo-start',
-  '__A_DEMLEFT2__': 'demo-left2', '__A_DEMLEFT1__': 'demo-left1',
-  '__A_DEMODONE__': 'demo-done', '__A_DEPOSITPOPUP__': 'deposit-popup'
+  '__A_REGISTER__': 'register',
+  '__A_DEMO__': 'demo',
+  '__A_DEPOSIT__': 'deposit',
+  '__A_WIN__': 'win'
 };
 let out = src;
 for (const [tok, file] of Object.entries(map)) {
   if (!out.includes(tok)) throw new Error('token unused in source: ' + tok);
   out = out.split(tok).join(uri(file));
 }
-if (/__A_[A-Z0-9]+__/.test(out)) throw new Error('unreplaced audio token remains');
+if (/__A_[A-Z0-9]+__/.test(out)) {
+  const left = out.match(/__A_[A-Z0-9]+__/g);
+  throw new Error('stale audio tokens remain: ' + [...new Set(left)].join(', '));
+}
 
 const outDir = path.join(ROOT, 'dist');
 fs.mkdirSync(outDir, { recursive: true });
@@ -74,4 +68,4 @@ function setBal(v){bal=v;r();if(window.GBGMWingo)GBGMWingo.setBalance(v);}r();</
 </body></html>`;
 fs.mkdirSync(path.join(ROOT, 'demo'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'demo/index.html'), demo);
-console.log('built dist/gbgm-wingo.js', fs.statSync(path.join(outDir, 'gbgm-wingo.js')).size, 'bytes (premium audio inlined)');
+console.log('built dist/gbgm-wingo.js', fs.statSync(path.join(outDir, 'gbgm-wingo.js')).size, 'bytes (4 core audios inlined)');

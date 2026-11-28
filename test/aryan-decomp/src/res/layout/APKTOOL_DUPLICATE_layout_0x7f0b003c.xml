@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center" android:id="@id/APKTOOL_DUPLICATE_id_0x7f08010a" android:layout_width="256.0dip" android:layout_height="256.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.timepicker.ClockHandView android:id="@id/APKTOOL_DUPLICATE_id_0x7f08010b" android:tag="skip" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUPLICATE_attr_0x7f0302cf="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302d5="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302e9="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f0302ed="APKTOOL_DUPLICATE_id_0x7f08016c" app:APKTOOL_DUPLICATE_attr_0x7f030418="24.0dip" />
+</merge>

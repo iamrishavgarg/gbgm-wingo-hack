@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f110144" parent="@style/APKTOOL_DUPLICATE_style_0x7f11014f" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f110145" parent="@style/APKTOOL_DUPLICATE_style_0x7f110150" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f11014f" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f110150" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>
